@@ -67,14 +67,17 @@ def ask_with_validation(message: str, validator) -> str:
             return answer
         print(result if isinstance(result, str) else "Invalid input, try again.")
 print(" BEN CODE ")
+
+
 def code():
+    global owner
     try:
         while True:
-            cmd = input("~$ ").lower()
+            cmd = input("~$ ").strip().lower()
             if cmd == "hello":
                 print("Unknown command, Maybe it was but nothing settled for 'hello'.")
             elif cmd == "owner":
-                perms = ask_password("Are you sure you are an owner? ~$ ")
+                perms = ask_password("Are you sure you are an owner?")
                 if perms == "111":
                     print("Owner is approved, Another commands is available.")
                     owner = "1"
@@ -90,4 +93,9 @@ def code():
                     print("Bro hacked it, but didn't get it right")
             else:
                 print("Unknown command, maybe be good at typing, or ask your parents.")
-            
+    except (KeyboardInterrupt, EOFError):
+        print("\nExiting.")
+
+
+if __name__ == "__main__":
+    code()
