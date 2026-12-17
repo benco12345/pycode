@@ -98,4 +98,8 @@ def code():
 
 
 if __name__ == "__main__":
+<<<<<<< HEAD
     code()
+=======
+    code()
+>>>>>>> 82e4fbf9b3de3e744b6bbaab15c66be910669fb9
