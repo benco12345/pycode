@@ -1,7 +1,10 @@
 import time
 import os
 import sys
+
 owner = "0"
+
+
 def ask_text(message: str, default: str = "") -> str:
     suffix = f" [{default}]" if default else ""
     answer = input(f"{message}{suffix}: ").strip()
@@ -66,6 +69,8 @@ def ask_with_validation(message: str, validator) -> str:
         if result is True:
             return answer
         print(result if isinstance(result, str) else "Invalid input, try again.")
+
+
 print(" BEN CODE ")
 
 
@@ -98,8 +103,4 @@ def code():
 
 
 if __name__ == "__main__":
-<<<<<<< HEAD
     code()
-=======
-    code()
->>>>>>> 82e4fbf9b3de3e744b6bbaab15c66be910669fb9
